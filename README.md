@@ -1,4 +1,5 @@
 # ravigoyal-demo
-this is my sample repo
+This is my sample repo
 <br>
-i am the library for only one person
+I am the library for only one person but at that time I am alone.
+Author - Ravi Goyal
